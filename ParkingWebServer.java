@@ -14,7 +14,7 @@ import javax.swing.border.CompoundBorder;
 import javax.swing.border.EmptyBorder;
 import javax.swing.border.LineBorder;
 
-public class ParkingGUI extends JFrame {
+public class ParkingWebServer extends JFrame {
 
     static class ParkingFullException extends Exception {
         public ParkingFullException(String msg) { super(msg); }
